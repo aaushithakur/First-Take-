@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A friendly starting point for student and beginner musicians. Find a lesson, try an idea, and finish your first music session.">
+  <title>First Take — Start making music</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <a class="site-name" href="index.html"><span class="brand-mark" aria-hidden="true">♫</span> First Take<span class="brand-caption">Small steps. Your sound.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home &amp; resources</a>
+      <a href="session.html">Your session</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="introduction" aria-labelledby="welcome-title">
+      <div class="hero-copy">
+        <p class="eyebrow">For student &amp; beginner musicians</p>
+        <h1 id="welcome-title">Small idea.<br>Big feeling.<br><span>First take.</span></h1>
+        <p>You don’t need a studio to start. Find a simple lesson, try a melody or beat, and turn one small idea into a recording.</p>
+        <div class="actions"><a class="button" href="session.html">Start or continue a session</a><a class="text-link" href="#resources-title">Explore resources</a></div>
+        <p class="hero-note">Five small steps · Go at your own pace</p>
+      </div>
+      <div class="sound-card" aria-hidden="true">
+        <div class="sound-card-top"><span>THE SOUND STARTS WITH YOU</span><span>✳</span></div>
+        <div class="record"><div class="record-label">YOUR SOUND<br><strong>first take.</strong><span>VOL. 01</span></div></div><span class="record-sticker">Just press<br>start.</span>
+        <div class="waveform"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p>A little rhythm. A little curiosity.</p>
+      </div>
+    </section>
+    <section class="pathway" aria-label="How to get started">
+      <div><span class="path-icon" aria-hidden="true">✳</span><h2>Learn a little</h2><p>Choose one resource that interests you.</p></div>
+      <div><span class="path-icon" aria-hidden="true">♫</span><h2>Try an idea</h2><p>Hum a few notes or tap a short beat.</p></div>
+      <div><span class="path-icon" aria-hidden="true">◎</span><h2>Keep your first take</h2><p>Record it in your app. Build from there.</p></div>
+    </section>
+    <section aria-labelledby="resources-title">
+      <div class="section-heading"><div><p class="eyebrow">A starting point, without the overwhelm</p><h2 id="resources-title">Find your next small step</h2><p>Short activities and real lessons to help you get going.</p></div>
+        <div id="topic-filters" hidden><label for="topic-filter">Choose a topic</label><select id="topic-filter" aria-controls="resource-grid" autocomplete="off"><option value="all">All topics</option><option value="getting-started">Getting started</option><option value="beats">Beats &amp; rhythm</option><option value="melodies">Melodies</option><option value="recording">Recording</option></select></div>
+      </div>
+      <p id="filter-status" class="muted" role="status">Showing all 6 resources.</p>
+      <div class="resources" id="resource-grid">
+        <article data-topic="getting-started"><div class="resource-art art-start" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="topic">Getting started</p><h3>No studio? No problem.</h3><p>Explore the basics using Ableton’s browser lessons. Start by switching a few sounds on and off.</p><p class="resource-source">Ableton Learning Music · Interactive lesson</p><a href="https://learningmusic.ableton.com/" target="_blank" rel="noopener noreferrer">Explore music-making basics<span class="sr-only"> (opens in a new tab)</span></a></article>
+        <article data-topic="getting-started"><div class="resource-art art-grid" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="topic">Getting started</p><h3>Put your first idea on a grid</h3><p>Try adding a few notes in Song Maker, then press play. Change one note and listen to the difference.</p><p class="resource-source">Chrome Music Lab · Creative tool</p><a href="https://musiclab.chromeexperiments.com/Song-Maker/" target="_blank" rel="noopener noreferrer">Try Song Maker<span class="sr-only"> (opens in a new tab)</span></a></article>
+        <article data-topic="beats"><div class="resource-art art-pulse" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="topic">Beats &amp; rhythm</p><h3>Find your pulse</h3><p>Count “1, 2, 3, 4” and tap along. Explore how changing the tempo makes a pattern feel different.</p><p class="resource-source">Ableton Learning Music · Interactive lesson</p><a href="https://learningmusic.ableton.com/make-beats/beat-and-tempo.html" target="_blank" rel="noopener noreferrer">Understand beat and tempo<span class="sr-only"> (opens in a new tab)</span></a></article>
+        <article data-topic="beats"><div class="resource-art art-beat" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="topic">Beats &amp; rhythm</p><h3>Build a simple beat</h3><p>Try a kick on 1 and 3 and a clap on 2 and 4. Use the lesson’s grid to experiment with your pattern.</p><p class="resource-source">Ableton Learning Music · Interactive lesson</p><a href="https://learningmusic.ableton.com/make-beats/make-beats.html" target="_blank" rel="noopener noreferrer">Make your first beat<span class="sr-only"> (opens in a new tab)</span></a></article>
+        <article data-topic="melodies"><div class="resource-art art-melody" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="topic">Melodies</p><h3>Make a tune with a few notes</h3><p>A melody is a sequence of notes. Start with three notes, repeat them, then change the last one.</p><p class="resource-source">Ableton Learning Music · Interactive lesson</p><a href="https://learningmusic.ableton.com/make-melodies/make-melodies.html" target="_blank" rel="noopener noreferrer">Explore making melodies<span class="sr-only"> (opens in a new tab)</span></a></article>
+        <article data-topic="recording"><div class="resource-art art-record" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><p class="topic">Recording</p><h3>Capture a short take</h3><p>Use your phone recorder or an app you know. Using Audacity? Its guide explains microphone setup and a test recording.</p><p class="resource-source">Audacity Support · Step-by-step guide</p><a href="https://support.audacityteam.org/basics/recording-your-voice-and-microphone" target="_blank" rel="noopener noreferrer">Read the recording guide<span class="sr-only"> (opens in a new tab)</span></a></article>
+      </div>
+      <p class="resource-note">Learning links open in a new tab so you can keep your place here. External resources need internet access; Song Maker recommends Chrome.</p>
+      <noscript><p>All resources are shown. JavaScript is needed to use the topic filter.</p></noscript>
+    </section>
+    <section class="closing-panel" aria-labelledby="ready-title"><div><h2 id="ready-title">One idea is enough to start.</h2><p>Follow the checklist. Come back whenever you’re ready.</p></div><a class="button" href="session.html">Open your session</a></section>
+  </main>
+  <footer><p><strong>First Take</strong> · Small steps. Your sound.</p><p>A starting point for making music.</p></footer>
+</body>
+</html>

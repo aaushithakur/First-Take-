@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Make one short recording with a guided five-step checklist. Return to your saved progress whenever you are ready.">
+  <title>First Take — Your session</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <a class="site-name" href="index.html"><span class="brand-mark" aria-hidden="true">♫</span> First Take<span class="brand-caption">Small steps. Your sound.</span></a>
+    <nav aria-label="Main navigation"><a href="index.html">Home &amp; resources</a><a href="session.html" aria-current="page">Your session</a></nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="session-intro" aria-labelledby="session-title"><p class="eyebrow">A little progress is still progress</p><h1 id="session-title">Make something<br><span>that sounds like you.</span></h1><p>Your goal: one short recording. Follow these five steps, and pick up where you left off when you return.</p></section>
+    <div class="session-layout">
+      <section class="checklist-panel" aria-label="Your session checklist">
+        <div id="progress-summary" hidden><p id="checklist-status" role="status">0 of 5 steps complete.</p><progress id="session-progress" value="0" max="5" aria-label="Session completion">0 of 5 steps complete</progress><p id="session-message">Start small. Choose a tool you already have.</p></div>
+        <fieldset id="session-checklist"><legend>Your five steps</legend>
+          <div class="step"><label for="choose-tool"><input type="checkbox" id="choose-tool"><span>Choose your tool</span></label><div class="step-content"><p>A phone recorder or a music app you already know is enough.</p><a href="https://musiclab.chromeexperiments.com/Song-Maker/" target="_blank" rel="noopener noreferrer">Need a tool? Try Song Maker<span class="sr-only"> (opens in a new tab)</span></a></div></div>
+          <div class="step"><label for="find-space"><input type="checkbox" id="find-space"><span>Find a comfortable spot</span></label><div class="step-content"><p>Choose somewhere quiet. Make a quick test to check for background noise.</p></div></div>
+          <div class="step"><label for="pick-idea"><input type="checkbox" id="pick-idea"><span>Pick a simple melody or beat</span></label><div class="step-content"><p>Choose just one of these starting points. It doesn’t have to be perfect.</p><div class="idea-options"><div><h3>Try a melody</h3><p>Hum three notes, repeat them, then change the last note.</p><a href="https://learningmusic.ableton.com/make-melodies/make-melodies.html" target="_blank" rel="noopener noreferrer">Learn to make a melody<span class="sr-only"> (opens in a new tab)</span></a></div><div><h3>Try a beat</h3><p>Count to four. Tap on 1 and 3; clap on 2 and 4. Repeat.</p><a href="https://learningmusic.ableton.com/make-beats/make-beats.html" target="_blank" rel="noopener noreferrer">Learn to make a beat<span class="sr-only"> (opens in a new tab)</span></a></div></div></div></div>
+          <div class="step"><label for="record-take"><input type="checkbox" id="record-take"><span>Record a short take</span></label><div class="step-content"><p>Try 10–20 seconds in your recording app. Listen back and try again if you want.</p><a href="https://support.audacityteam.org/basics/recording-your-voice-and-microphone" target="_blank" rel="noopener noreferrer">Recording in Audacity: setup guide<span class="sr-only"> (opens in a new tab)</span></a></div></div>
+          <div class="step"><label for="save-idea"><input type="checkbox" id="save-idea"><span>Listen back and save your idea</span></label><div class="step-content"><p>Save your recording in your music app with a name you’ll recognise, such as “First idea”. Notice one thing you like about it.</p></div></div>
+        </fieldset>
+        <p id="storage-note" role="status">Your checklist ticks can be saved in this browser when JavaScript and browser storage are available.</p>
+        <noscript><p>You can use the checklist for this visit. JavaScript is needed to count and save completed steps.</p></noscript>
+      </section>
+      <aside class="session-aside" aria-labelledby="reminder-title"><p class="eyebrow">Keep it simple</p><h2 id="reminder-title">Every sound<br>starts somewhere.</h2><p>You’re here to try an idea. A few notes or one repeating beat is a good place to begin.</p><hr><h3>Coming back later?</h3><p>Your ticks are restored automatically in this browser when storage is available. No account needed.</p><p class="muted">Only checklist ticks are saved here. Make and save audio in your own app. Progress does not sync across devices.</p><a href="index.html#resources-title">Browse all resources</a></aside>
+    </div>
+    <section class="about" aria-labelledby="about-title"><h2 id="about-title">Made for the “where do I start?” moment.</h2><p>First Take helps student and beginner musicians move from searching for advice to trying one small idea. Focused resources help you start; a saved checklist helps you return.</p><p class="muted">External lessons open in a new tab and need internet access. You can keep using this checklist while you learn.</p></section>
+  </main>
+  <footer><p><strong>First Take</strong> · Small steps. Your sound.</p><p>A starting point for making music.</p></footer>
+</body>
+</html>
